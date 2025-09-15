@@ -233,9 +233,7 @@ fun RegisterScreen(
                                             "telefone" to telefone
                                         )
                                         db.collection("banco").add(usuario).await()
-                                        withContext(Dispatchers.Main) {
-                                            onRegisterComplete()
-                                        }
+                                     
                                     }
                                 } else {
                                     Toast.makeText(context, "Erro: ${task.exception?.message}", Toast.LENGTH_SHORT).show()
